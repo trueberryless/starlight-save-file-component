@@ -131,6 +131,8 @@ The `<SaveFile>` component accepts the following props, as well as all other [`<
 
 The title of the save file component to display.
 
+The value is inserted as HTML, so tags like `<code>` are rendered. Do not pass untrusted content.
+
 ### `href`
 
 **required**  
@@ -146,6 +148,8 @@ For a file on another domain, the `download` attribute and [`fileName`](#filenam
 **type:** `string`
 
 An optional description to display below the title.
+
+The value is inserted as HTML, so tags like `<code>` are rendered. Do not pass untrusted content.
 
 ### `fileName`
 
